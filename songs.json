@@ -1,0 +1,646 @@
+[
+  {
+    "id": 1,
+    "title": "#Tape 1",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_1(0).mp3"
+  },
+  {
+    "id": 2,
+    "title": "#Tape 2",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_2(0).mp3"
+  },
+  {
+    "id": 3,
+    "title": "#Tape 3",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_3(0).mp3"
+  },
+  {
+    "id": 4,
+    "title": "#Tape 4",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_4(0).mp3"
+  },
+  {
+    "id": 5,
+    "title": "#Tape 5",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_5(0).mp3"
+  },
+  {
+    "id": 6,
+    "title": "#Tape 6",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_6(0).mp3"
+  },
+  {
+    "id": 7,
+    "title": "#Tape 7",
+    "artist": "Ali Makaho",
+    "durationMs": 1800000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_#TAPE_7(0).mp3"
+  },
+  {
+    "id": 8,
+    "title": "Abokan Gaba",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ABOKAN_GABA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 9,
+    "title": "Aikin Makkah",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AIKIN_MAKKAH_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 10,
+    "title": "Alh. Audu Kwar G",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALH._AUDU_KWAR_G_-_OFFICIAL_AUDIO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 11,
+    "title": "Alh. Haruna Abubakar Chikatanki",
+    "artist": "Ali Makaho",
+    "durationMs": 540000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALH._HARUNA_ABUBAKAR_CHIKATANKI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 12,
+    "title": "Alh. Juyi Bakwai",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALH._JUYI_BAKWAI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 13,
+    "title": "Alh. Musa Jadda",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALH._MUSA_JADDA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 14,
+    "title": "Alh. Sabo",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALH._SABO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 15,
+    "title": "Aliko Uban Saude",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALIKO_UBAN_SAUDE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 16,
+    "title": "Aliya",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALIYA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 17,
+    "title": "Aliyu Yahaya Rimi",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALIYU_YAHAYA_RIMI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 18,
+    "title": "Ali M. Lauwalin Mahaukata",
+    "artist": "Ali Makaho",
+    "durationMs": 540000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALI_M._LAUWALIN_MAHAUKATA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 19,
+    "title": "Allah Bani",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_BANI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 20,
+    "title": "Allah Bani Kudi Inje Makkah",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_BANI_KUDI_INJE_MAKKAH_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 21,
+    "title": "Allah Kare",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_KARE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 22,
+    "title": "Allah Kayi Mun Sauki",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_KAYI_MUN_SAUKI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 23,
+    "title": "Allah Ka Fidda Musulmi",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_KA_FIDDA_MUSULMI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 24,
+    "title": "Allah Ka Taimaki Dan Garba",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_KA_TAIMAKI_DAN_GARBA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 25,
+    "title": "Allah Mai Gaba",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_MAI_GABA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 26,
+    "title": "Allah Sadamu Da Alkhairinsa",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_SADAMU_DA_ALKHAIRINSA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 27,
+    "title": "Allah Ya Ubangiji",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ALLAH_YA_UBANGIJI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 28,
+    "title": "Amadu Bauchi",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AMADU_BAUCHI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 29,
+    "title": "Amarya Soyayya",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AMARYA_SOYAYYA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 30,
+    "title": "Aminatu",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AMINATU_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 31,
+    "title": "Amina Bulbul",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AMINA_BULBUL_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 32,
+    "title": "Amina Shuwa",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_AMINA_SHUWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 33,
+    "title": "Baban Murtala",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BABAN_MURTALA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 34,
+    "title": "Baihana Bawa Rabo",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BAIHANA_BAWA_RABO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 35,
+    "title": "Balansi Gaye",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BALANSI_GAYE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 36,
+    "title": "Bala Na Sa Ade",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BALA_NA_SA_ADE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 37,
+    "title": "Balinbali",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BALINBALI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 38,
+    "title": "Bamako",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BAMAKO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 39,
+    "title": "Ban Kwana Nigeria",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BAN_KWANA_NIGERIA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 40,
+    "title": "BBC London",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BBC_LONDON_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 41,
+    "title": "Birnin Kari",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BIRNIN_KARI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 42,
+    "title": "Boka",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BOKA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 43,
+    "title": "Bukar Cika Tanki",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_BUKAR_CIKA_TANKI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 44,
+    "title": "Cuwa Cuwa",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_CUWA_CUWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 45,
+    "title": "Dallah Dallah",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DALLAH_DALLAH_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 46,
+    "title": "Dan Arewa",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_AREWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 47,
+    "title": "Dan Audu Barau Ganbasha",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_AUDU_BARAU_GANBASHA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 48,
+    "title": "Dan Garba",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_GARBA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 49,
+    "title": "Dan Kabo",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_KABO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 50,
+    "title": "Dan Kuturu",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_KUTURU_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 51,
+    "title": "Dan Mai Darusa",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_MAI_DARUSA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 52,
+    "title": "Dan Meban Tsoro",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAN_MEBAN_TSORO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 53,
+    "title": "Dauda Dan Yawa",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAUDA_DAN_YAWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 54,
+    "title": "Dawo Dawo",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_DAWO_DAWO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 55,
+    "title": "D 1",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_D_1_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 56,
+    "title": "Fahinta",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_FAHINTA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 57,
+    "title": "Gambo Dogo",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GAMBO_DOGO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 58,
+    "title": "Gandja",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GANDJA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 59,
+    "title": "Gangar Gwarzo",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GANGAR_GWARZO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 60,
+    "title": "Garba Habu",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GARBA_HABU_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 61,
+    "title": "Garba Maje Buhari",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GARBA_MAJE_BUHARI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 62,
+    "title": "Garin Mariri",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GARIN_MARIRI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 63,
+    "title": "Ga Yara",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GA_YARA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 64,
+    "title": "Gidan Malami 1",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GIDAN_MALAMI_1_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 65,
+    "title": "Godiya Tashar Kuka",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GODIYA_TASHAR_KUKA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 66,
+    "title": "Goron Gudu",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GORON_GUDU_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 67,
+    "title": "Gudaliya",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GUDALIYA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 68,
+    "title": "Gudaliya No.5",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GUDALIYA_NO.5_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 69,
+    "title": "Gudubale 2",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GUDUBALE_2_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 70,
+    "title": "Gudubale 3",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GUDUBALE_3_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 71,
+    "title": "Gurmi Jani",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GURMI_JANI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 72,
+    "title": "Gurmi Na",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GURMI_NA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 73,
+    "title": "Gurmi Ya Tafi Zage",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_GURMI_YA_TAFI_ZAGE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 74,
+    "title": "Kansilan Warawa",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_KANSILAN_WARAWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 75,
+    "title": "Kaza Mai Kwai",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_KAZA_MAI_KWAI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 76,
+    "title": "Kidan Amarya Da Ango",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_KIDAN_AMARYA_DA_ANGO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 77,
+    "title": "Kidan Fulani",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_KIDAN_FULANI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 78,
+    "title": "Kida Na Masoyi",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_KIDA_NA_MASOYI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 79,
+    "title": "Magaji Direba Dan Zabuwa",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_MAGAJI_DIREBA_DAN_ZABUWA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 80,
+    "title": "Mai Wuro",
+    "artist": "Ali Makaho",
+    "durationMs": 420000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_MAI_WURO_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 81,
+    "title": "Mandula 1",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_MANDULA_1_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 82,
+    "title": "Mandula 2",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_MANDULA_2_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 83,
+    "title": "Nagama Da Arne Fahinta 1",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_NAGAMA_DA_ARNE_FAHINTA_1_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 84,
+    "title": "Sama Ila Danlasan",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_SAMA_ILA_DANLASAN_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 85,
+    "title": "Ussaini Bako Sarki",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_USSAINI_BAKO_SARKI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 86,
+    "title": "Wakar Dauda Na Faruq",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_WAKAR_DAUDA_NA_FARUQ_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 87,
+    "title": "Wakar Direba",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_WAKAR_DIREBA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 88,
+    "title": "Wakar Gwamna Muhammadu Abubakar Rimi",
+    "artist": "Ali Makaho",
+    "durationMs": 540000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_WAKAR_GWAMNA_MUHAMMADU_ABUBAKAR_RIMI_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 89,
+    "title": "Wakar Manyan S.D.P Ta Ali Mandula",
+    "artist": "Ali Makaho",
+    "durationMs": 540000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_WAKAR_MANYAN_S.D.P_TA_ALI_MANDULA_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 90,
+    "title": "Wakar Sumaila Local Government",
+    "artist": "Ali Makaho",
+    "durationMs": 510000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_WAKAR_SUMAILA_LOCAL_GOVERNMENT_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 91,
+    "title": "Yau Da Gobe",
+    "artist": "Ali Makaho",
+    "durationMs": 450000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_YAU_DA_GOBE_-_OFFICIAL_AUDIO(0).mp3"
+  },
+  {
+    "id": 92,
+    "title": "Zama Da Mutane Dadi",
+    "artist": "Ali Makaho",
+    "durationMs": 480000,
+    "mediaUri": "https://pub-fa4f415a8ae84802b942a39fe00ffd2c.r2.dev/songs/ALI_MAKAHO_-_ZAMA_DA_MUTANE_DADI_-_OFFICIAL_AUDIO(0).mp3"
+  }
+]
